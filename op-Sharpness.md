@@ -2,7 +2,7 @@ Estimate 'sharpness' of an input image. See [fpd-vision XP005](https://github.co
 
 The code is based on MATLAB [scripts](http://www.mathworks.com/matlabcentral/fileexchange/27314-focus-measure) of several state-of-the-art focus measurement methods. The author of the scripts is Said Pertuz (see below for copyright notice).
 
-### Methods
+# Methods
 The following methods are implemented
 
 ## GRAS - Absolute squared gradient
@@ -24,11 +24,11 @@ A.M. Eskicioglu and P. S. Fisher. Image quality measures and their performance. 
 </pre>
 
 
-#### Pipeline
+# Pipeline
 <pre> {"op":"sharpness", "method":"GRAS"}</pre>
 * **method** which method to use
 
-#### Stage Model
+# Stage Model
 <pre>
 {
   "s1":{
@@ -38,7 +38,7 @@ A.M. Eskicioglu and P. S. Fisher. Image quality measures and their performance. 
 </pre>
 * **sharpness** computed sharpness
 
-#### Example with GRAS method
+# Example with GRAS method
 <pre>firesight -i img/cam.jpg -p json/sharpness.json</pre>
 <pre>
   "s1":{
@@ -46,7 +46,7 @@ A.M. Eskicioglu and P. S. Fisher. Image quality measures and their performance. 
   }
 </pre>
 
-### Copyright for the original MATLAB scripts
+# Copyright for the original MATLAB scripts
 Copyright (c) 2010, Said Pertuz
 All rights reserved.
 
