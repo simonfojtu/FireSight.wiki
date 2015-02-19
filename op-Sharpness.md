@@ -3,7 +3,7 @@ Estimate 'sharpness' of an input image. See [fpd-vision XP005](https://github.co
 ### Methods
 The following methods are implemented
 
-1 GRAS - Absolute squared gradient
+* GRAS - Absolute squared gradient
 
 A.M. Eskicioglu and P. S. Fisher. Image quality measures and their performance. Communications, IEEE Transactions on, 43(12):2959–2965, 1995
 
@@ -13,13 +13,15 @@ A.M. Eskicioglu and P. S. Fisher. Image quality measures and their performance. 
         FM = mean2(FM);
 </pre>
 
-2 LAPE - Energy of laplacian [Subbarao92a]
++ LAPE - Energy of laplacian [Subbarao92a]
 
 <pre>
         LAP = fspecial('laplacian');
         FM = imfilter(Image, LAP, 'replicate', 'conv');
         FM = mean2(FM.^2);
 </pre>
+
+- TEST
 
 #### Pipeline
 <pre> {"op":"sharpness", "method":"GRAS"}</pre>
