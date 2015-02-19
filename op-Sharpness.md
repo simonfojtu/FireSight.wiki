@@ -1,6 +1,6 @@
 Estimate 'sharpness' of an input image. See [fpd-vision XP005](https://github.com/firepick1/fpd-vision/tree/master/XP005-focal-range) for more information.
 
-The code is based on MATLAB [scripts](http://www.mathworks.com/matlabcentral/fileexchange/27314-focus-measure) of several state-of-the-art focus measurement methods. The author of the MATLAB script is Said Pertuz (see below for copyright notice).
+The code is based on MATLAB [scripts](http://www.mathworks.com/matlabcentral/fileexchange/27314-focus-measure) of several state-of-the-art focus measurement methods. The author of the scripts is Said Pertuz (see below for copyright notice).
 
 ### Methods
 The following methods are implemented
