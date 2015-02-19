@@ -2,6 +2,7 @@ Estimate 'sharpness' of an input image. See [fpd-vision XP005](https://github.co
 
 ### Methods
 The following methods are implemented
+
 1 GRAS - Absolute squared gradient
 
 A.M. Eskicioglu and P. S. Fisher. Image quality measures and their performance. Communications, IEEE Transactions on, 43(12):2959–2965, 1995
