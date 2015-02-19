@@ -7,7 +7,7 @@ The following methods are implemented
 
 ## GRAS - Absolute squared gradient
 
-A.M. Eskicioglu and P. S. Fisher. Image quality measures and their performance. Communications, IEEE Transactions on, 43(12):2959–2965, 1995
+A.M. Eskicioglu and P. S. Fisher. Image quality measures and their performance. Transactions on Communications, 43(12):2959-2965, 1995
 
 <pre>
         Ix = diff(Image, 1, 2);
@@ -15,7 +15,9 @@ A.M. Eskicioglu and P. S. Fisher. Image quality measures and their performance. 
         FM = mean2(FM);
 </pre>
 
-## LAPE - Energy of laplacian [Subbarao92a]
+## LAPE - Energy of laplacian
+
+Murali Subbarao, Tae Choi, Arman Nikzad. Focusing Techniques. Journal of Optical Engineering. 32:2824-2836, 1992
 
 <pre>
         LAP = fspecial('laplacian');
