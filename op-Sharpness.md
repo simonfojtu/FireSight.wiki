@@ -25,7 +25,7 @@ Murali Subbarao, Tae Choi, Arman Nikzad. Focusing Techniques. Journal of Optical
         FM = mean2(FM.^2);
 </pre>
 
-@@LAPM - Modified Laplacian
+##LAPM - Modified Laplacian
 
 Shree K. Nayar. Shape from Focus. Technical Report. Carnegie Mellon University. 1989
 
