@@ -25,6 +25,17 @@ Murali Subbarao, Tae Choi, Arman Nikzad. Focusing Techniques. Journal of Optical
         FM = mean2(FM.^2);
 </pre>
 
+@@LAPM - Modified Laplacian
+
+Shree K. Nayar. Shape from Focus. Technical Report. Carnegie Mellon University. 1989
+
+<pre>
+        M = [-1 2 -1];        
+        Lx = imfilter(Image, M, 'replicate', 'conv');
+        Ly = imfilter(Image, M', 'replicate', 'conv');
+        FM = abs(Lx) + abs(Ly);
+        FM = mean2(FM);
+</pre>
 
 # Pipeline
 <pre> {"op":"sharpness", "method":"GRAS"}</pre>
